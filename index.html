@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная викторина</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="quiz-box">
+        <h1>Интерактивная викторина</h1>
+
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <p id="questionNumber">Вопрос 1 из 10</p>
+        <h2 id="questionText">Текст вопроса</h2>
+
+        <div id="answers"></div>
+
+        <button id="nextBtn" onclick="nextQuestion()">Следующий вопрос</button>
+        <button id="resultBtn" onclick="showResult()">Результаты</button>
+
+        <div id="resultBox">
+            <h2>Ваш результат</h2>
+            <p id="scoreText"></p>
+            <button onclick="restartQuiz()">Начать заново</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
